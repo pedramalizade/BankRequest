@@ -30,7 +30,6 @@ Built using **Clean Architecture principles**:
 - ⚙️ **Request Workflow**
   - Structured processing pipeline
   - Business rule validation
-
 - 🗄️ **Persistence Layer**
   - Entity Framework Core integration
 ---
