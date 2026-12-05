@@ -47,7 +47,6 @@ Built using **Clean Architecture principles**:
 - JWT Authentication
 
 ---
-
 ## 📌 Purpose
 
 This project demonstrates backend engineering skills through the implementation of a structured financial request processing system.
